@@ -10,13 +10,15 @@
 ---
 
 # 1. 交叉编译器使用场景
-![编译器选型图](./assets/20260723111256.png)
 
 正点原子I.MX6ULL提供两套交叉编译器，适用场景区分：
+
 ## 1.1 Linaro 编译器（arm-linux-gnueabihf）
+
 参考教程：《【正点原子】I.MX6U 嵌入式 Linux 驱动开发指南》
-路径：光盘资料 → 05、开发工具 → 01、交叉编译器
-工具包：
+路径： `01-tools` 里有编译工具
+
+
 ```bash
 gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf.tar.xz
 ```
